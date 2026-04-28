@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLECRAFT | LOGIN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-black font-lexend selection:bg-primary selection:text-white">
+
+    <main class="min-h-screen grid grid-cols-1 lg:grid-cols-2">
+        <!-- Left: Visual Side -->
+        <div class="hidden lg:flex bg-black relative items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 opacity-40">
+                <img src="/NIKE/nike_zoomx_running_shoes_speed_comfort.jpg" class="w-full h-full object-cover">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+            
+            <div class="relative z-10 p-24 text-white">
+                <a href="index.html" class="text-4xl font-black italic tracking-tighter mb-12 block">SOLECRAFT</a>
+                <h1 class="text-6xl font-bold mb-6">UNLEASH YOUR<br>POTENTIAL.</h1>
+                <p class="text-zinc-400 max-w-md text-lg leading-relaxed">Join the elite community of athletes and creators. Access exclusive drops, personalized gear, and advanced performance analytics.</p>
+                
+                <div class="mt-24 grid grid-cols-3 gap-8">
+                    <div>
+                        <p class="text-2xl font-bold">50k+</p>
+                        <p class="text-xs text-zinc-500 uppercase tracking-widest">Active Members</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-bold">120+</p>
+                        <p class="text-xs text-zinc-500 uppercase tracking-widest">Exclusive Drops</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-bold">24/7</p>
+                        <p class="text-xs text-zinc-500 uppercase tracking-widest">Pro Support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Form Side -->
+        <div class="flex items-center justify-center p-8 lg:p-24 bg-white">
+            <div class="w-full max-w-md">
+                <div class="mb-12">
+                    <h2 class="text-3xl font-bold mb-2">Welcome Back</h2>
+                    <p class="text-zinc-500">Sign in to your SoleCraft account to continue.</p>
+                </div>
+
+                <form id="login-form" class="space-y-6">
+                    <div class="space-y-2">
+                        <label class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Email Address</label>
+                        <input type="email" required placeholder="name@example.com" 
+                            class="w-full p-4 border border-zinc-100 bg-zinc-50 focus:bg-white focus:border-black transition-all outline-none">
+                    </div>
+
+                    <div class="space-y-2">
+                        <div class="flex justify-between">
+                            <label class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Password</label>
+                            <a href="#" class="text-[10px] font-bold uppercase tracking-widest text-primary">Forgot?</a>
+                        </div>
+                        <input type="password" required placeholder="••••••••" 
+                            class="w-full p-4 border border-zinc-100 bg-zinc-50 focus:bg-white focus:border-black transition-all outline-none">
+                    </div>
+
+                    <div class="flex items-center gap-2 py-2">
+                        <input type="checkbox" id="remember" class="w-4 h-4 border-zinc-200 rounded">
+                        <label for="remember" class="text-xs text-zinc-500">Keep me signed in for 30 days</label>
+                    </div>
+
+                    <button type="submit" 
+                        class="w-full bg-black text-white py-5 font-bold uppercase tracking-[0.2em] hover:bg-primary transition-all active:scale-[0.98]">
+                        Sign In
+                    </button>
+                </form>
+
+                <div class="mt-8 pt-8 border-t border-zinc-100 flex flex-col gap-4">
+                    <button class="w-full py-4 border border-zinc-200 flex items-center justify-center gap-3 hover:bg-zinc-50 transition-all font-bold text-xs">
+                        <img src="https://www.svgrepo.com/show/355037/google.svg" class="w-4 h-4">
+                        CONTINUE WITH GOOGLE
+                    </button>
+                </div>
+
+                <p class="mt-12 text-center text-zinc-400 text-sm">
+                    Don't have an account? <a href="#" class="text-black font-bold border-b border-black">Join SoleCraft</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('login-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Simulate successful login
+            localStorage.setItem('solecraft_user', JSON.stringify({
+                name: 'Elite Member',
+                email: e.target.querySelector('input[type="email"]').value
+            }));
+
+            // Handle redirect
+            const urlParams = new URLSearchParams(window.location.search);
+            const redirect = urlParams.get('redirect') || 'index.html';
+            
+            // Show a quick success feedback before redirect
+            const btn = e.target.querySelector('button');
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin">sync</span>';
+            btn.classList.add('bg-primary');
+
+            setTimeout(() => {
+                location.href = redirect;
+            }, 800);
+        });
+    </script>
+</body>
+</html>

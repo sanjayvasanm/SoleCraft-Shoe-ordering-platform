@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SOLECRAFT | Engineered for the Extreme</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#F1F3F5",
+                        "surface-container-highest": "#E9ECEF",
+                        "primary-container": "#2e46ff",
+                        "surface-container-high": "#F1F3F5",
+                        "on-primary-fixed-variant": "#0023da",
+                        "secondary-container": "#E9ECEF",
+                        "on-surface-variant": "#495057",
+                        "surface-container-low": "#FFFFFF",
+                        "surface-container-lowest": "#FFFFFF",
+                        "on-tertiary": "#495057",
+                        "on-secondary-fixed-variant": "#495057",
+                        "on-surface": "#121317",
+                        "on-tertiary-fixed-variant": "#495057",
+                        "secondary-fixed": "#F8F9FA",
+                        "surface-bright": "#FFFFFF",
+                        "inverse-primary": "#2941fb",
+                        "primary": "#2e46ff",
+                        "surface-tint": "#2e46ff",
+                        "on-primary": "#FFFFFF",
+                        "surface-container": "#F8F9FA",
+                        "on-secondary-fixed": "#121317",
+                        "on-background": "#121317",
+                        "tertiary-fixed": "#F8F9FA",
+                        "outline": "#ADB5BD",
+                        "inverse-surface": "#121317",
+                        "tertiary-container": "#F1F3F5",
+                        "secondary-fixed-dim": "#DEE2E6",
+                        "error": "#BA1A1A",
+                        "surface": "#FFFFFF",
+                        "on-primary-fixed": "#000a63",
+                        "inverse-on-surface": "#FFFFFF",
+                        "on-error": "#FFFFFF",
+                        "tertiary-fixed-dim": "#DEE2E6",
+                        "on-error-container": "#410002",
+                        "on-primary-container": "#FFFFFF",
+                        "error-container": "#FFDAD6",
+                        "on-secondary": "#FFFFFF",
+                        "outline-variant": "#DEE2E6",
+                        "on-tertiary-container": "#121317",
+                        "secondary": "#495057",
+                        "surface-dim": "#F8F9FA",
+                        "on-tertiary-fixed": "#121317",
+                        "on-secondary-container": "#121317",
+                        "primary-fixed": "#dfe0ff",
+                        "background": "#FFFFFF",
+                        "tertiary": "#495057",
+                        "primary-fixed-dim": "#2e46ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "container-max": "1440px",
+                        "margin-edge": "64px",
+                        "gutter": "24px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "display": ["Lexend"],
+                        "h1": ["Lexend"],
+                        "h3": ["Lexend"],
+                        "label-caps": ["Space Grotesk"],
+                        "h2": ["Lexend"],
+                        "body-md": ["Lexend"],
+                        "body-lg": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "display": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { background-color: #FFFFFF; color: #121317; }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(0, 0, 0, 0.08); }
+        .indigo-glow { box-shadow: 0 10px 30px rgba(46, 70, 255, 0.1); }
+        .perspective-grid { background-image: linear-gradient(rgba(46, 70, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(46, 70, 255, 0.05) 1px, transparent 1px); background-size: 40px 40px; }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-body-md">
+<!-- TopNavBar -->
+<header class="bg-white/90 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-black/5">
+<div class="flex justify-between items-center h-20 px-8 max-w-[1440px] mx-auto">
+<a href="index.html" class="text-2xl font-black tracking-tighter text-black italic font-display">SOLECRAFT</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-lexend text-sm tracking-wide uppercase text-zinc-500 hover:text-black transition-all duration-300 active:scale-95 transition-transform" href="catalog.html">Shoes</a>
+<a class="font-lexend text-sm tracking-wide uppercase text-zinc-500 hover:text-black transition-all duration-300 active:scale-95 transition-transform" href="accessories.html">Accessories</a>
+<a class="font-lexend text-sm tracking-wide uppercase text-zinc-500 hover:text-black transition-all duration-300 active:scale-95 transition-transform" href="care.html">Care</a>
+</nav>
+<div class="flex items-center gap-6">
+<a href="cart.html" class="text-zinc-500 hover:text-black active:scale-95 transition-transform relative">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="cart-count hidden absolute -top-2 -right-2 bg-primary-container text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+</a>
+<a href="checkout.html" class="text-zinc-500 hover:text-black active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</a>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 perspective-grid -z-10 opacity-20"></div>
+<div class="absolute right-0 top-1/2 -translate-y-1/2 w-3/5 h-3/4 bg-primary-container/20 blur-[120px] rounded-full"></div>
+<div class="max-w-[1440px] mx-auto px-8 grid grid-cols-1 md:grid-cols-12 gap-gutter items-center w-full">
+<div class="md:col-span-6 z-10">
+<span class="font-label-caps text-primary mb-4 block">EVOLUTION OF VELOCITY</span>
+<h1 class="font-display text-display text-black mb-6">ENGINEERED FOR THE <span class="text-primary-container italic">EXTREME</span></h1>
+<p class="font-body-lg text-on-surface-variant max-w-lg mb-10">Experience precision-crafted footwear designed for maximum energy return and unparalleled stability. The Apex-01 is here.</p>
+<div class="flex gap-4">
+<button class="bg-primary-container text-white font-display font-bold py-4 px-10 border border-primary-container hover:bg-on-primary-fixed-variant transition-colors active:scale-95 uppercase tracking-wider" onclick="location.href='catalog.html'">Shop Now</button>
+<button class="bg-transparent border border-black/20 text-black font-display font-bold py-4 px-10 hover:bg-black/5 transition-colors active:scale-95 uppercase tracking-wider" onclick="location.href='catalog.html'">Learn Tech</button>
+</div>
+</div>
+<div class="md:col-span-6 relative">
+                    <img alt="Apex-01 Sneaker" class="w-full h-auto object-contain drop-shadow-[0_20px_50px_rgba(46,70,255,0.4)] rotate-[-12deg] scale-110" src="/NIKE/nike_zoomx_running_shoes_speed_comfort_.jpg"/>
+<div class="absolute -bottom-10 right-0 glass-card p-6 rounded-lg indigo-glow">
+<p class="font-label-caps text-zinc-500 mb-1">CURRENT TECH</p>
+<p class="font-h3 text-black">REACTIVE FOAM V4</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Categories Bento Grid -->
+<section class="py-section-gap max-w-[1440px] mx-auto px-8">
+<h2 class="font-h1 text-black mb-16 text-center">THE ECOSYSTEM</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter h-[800px] md:h-[600px]">
+<!-- Technical Footwear -->
+<div class="md:col-span-8 relative group overflow-hidden bg-surface-container-low border border-white/5">
+<img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-60" src="/NIKE/air_force_off_white_green.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-white via-transparent to-transparent"></div>
+<div class="absolute bottom-10 left-10">
+<h3 class="font-h2 text-black mb-2">Technical Footwear</h3>
+<p class="font-body-md text-zinc-400 mb-6">Designed for high-performance mechanics.</p>
+<a class="text-primary-container font-label-caps flex items-center gap-2 group-hover:gap-4 transition-all" href="catalog.html">EXPLORE SERIES <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+<!-- Performance Socks -->
+<div class="md:col-span-4 relative group overflow-hidden bg-surface-container-low border border-white/5">
+<img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-60" src="/socks/homens_1_par_meias_de_tripulacao_numero_padrao_listrado_ocasional_para_diario.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-white via-transparent to-transparent"></div>
+<div class="absolute bottom-10 left-10">
+<h3 class="font-h3 text-black mb-2">Performance Socks</h3>
+<a class="text-primary-container font-label-caps flex items-center gap-2 group-hover:gap-4 transition-all" href="accessories.html">VIEW GEAR <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+<!-- Care & Maintenance -->
+<div class="md:col-span-12 relative group overflow-hidden bg-surface-container-low border border-white/5 mt-gutter">
+<div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?q=80&amp;w=1972&amp;auto=format&amp;fit=crop')] bg-cover bg-center grayscale opacity-30 group-hover:opacity-50 transition-opacity" data-alt="close up of premium shoe cleaning brushes and materials on a slate surface"></div>
+<div class="relative z-10 h-full flex items-center justify-between px-10">
+<div class="py-12">
+<h3 class="font-h2 text-black mb-2">Care &amp; Maintenance</h3>
+<p class="font-body-md text-on-surface-variant">Preserve the engineering of your investment.</p>
+</div>
+<button class="bg-black text-white font-display font-bold py-3 px-8 hover:bg-primary-container hover:text-white transition-all" onclick="location.href='care.html'">GO TO LAB</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Recommended Section -->
+<section class="bg-surface-container-lowest py-section-gap">
+<div class="max-w-[1440px] mx-auto px-8">
+<div class="flex justify-between items-end mb-12">
+<div>
+<span class="font-label-caps text-primary mb-2 block">CURATED SELECTION</span>
+<h2 class="font-h1 text-black">RECOMMENDED FOR YOU</h2>
+</div>
+<div class="flex gap-2">
+<button class="p-3 border border-black/10 text-black hover:bg-primary-container hover:text-white transition-colors"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="p-3 border border-black/10 text-black hover:bg-primary-container hover:text-white transition-colors"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product 1 -->
+<div class="group border border-black/5 bg-white overflow-hidden transition-all hover:border-primary-container/30 cursor-pointer" onclick="location.href='pdp.html?id=2'">
+<div class="aspect-square relative overflow-hidden bg-surface-container-high">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/NIKE/air_jordan_xxxi_battle_grey_release_date.jpg"/>
+<span class="absolute top-4 left-4 bg-primary-container text-white font-label-caps px-2 py-1">NEW ARRIVAL</span>
+</div>
+<div class="p-6">
+<p class="font-label-caps text-zinc-500 mb-1">PRO SERIES</p>
+<h4 class="font-h3 text-black mb-4">AIR JORDAN XXXI</h4>
+<div class="flex justify-between items-center">
+<span class="font-h3 text-primary-container">₹15,999</span>
+<button class="add-to-cart-btn text-black hover:text-primary-container transition-colors" data-name="AIR JORDAN XXXI" data-price="₹15,999">
+<span class="material-symbols-outlined" data-weight="fill">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group border border-black/5 bg-white overflow-hidden transition-all hover:border-primary-container/30 cursor-pointer" onclick="location.href='pdp.html?id=4'">
+<div class="aspect-square relative overflow-hidden bg-surface-container-high">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/NIKE/kd_13_bred_.jpg"/>
+</div>
+<div class="p-6">
+<p class="font-label-caps text-zinc-500 mb-1">ULTRA LIGHT</p>
+<h4 class="font-h3 text-black mb-4">KD 13 BRED</h4>
+<div class="flex justify-between items-center">
+<span class="font-h3 text-primary-container">₹14,200</span>
+<button class="add-to-cart-btn text-black hover:text-primary-container transition-colors" data-name="KD 13 BRED" data-price="₹14,200">
+<span class="material-symbols-outlined" data-weight="fill">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group border border-black/5 bg-white overflow-hidden transition-all hover:border-primary-container/30 cursor-pointer" onclick="location.href='pdp.html?id=1'">
+<div class="aspect-square relative overflow-hidden bg-surface-container-high">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/NIKE/nike_zoomx_running_shoes_speed_comfort_.jpg"/>
+</div>
+<div class="p-6">
+<p class="font-label-caps text-zinc-500 mb-1">LUXURY SPORT</p>
+<h4 class="font-h3 text-black mb-4">VELOCITY ELITE X1</h4>
+<div class="flex justify-between items-center">
+<span class="font-h3 text-primary-container">₹18,500</span>
+<button class="add-to-cart-btn text-black hover:text-primary-container transition-colors" data-name="VELOCITY ELITE X1" data-price="₹18,500">
+<span class="material-symbols-outlined" data-weight="fill">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group border border-black/5 bg-white overflow-hidden transition-all hover:border-primary-container/30 cursor-pointer" onclick="location.href='pdp.html?id=7'">
+<div class="aspect-square relative overflow-hidden bg-surface-container-high">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/ADIDAS/yeezyyy.jpg"/>
+</div>
+<div class="p-6">
+<p class="font-label-caps text-zinc-500 mb-1">STABILITY+</p>
+<h4 class="font-h3 text-black mb-4">YEEZY BOOST</h4>
+<div class="flex justify-between items-center">
+<span class="font-h3 text-primary-container">₹19,500</span>
+<button class="add-to-cart-btn text-black hover:text-primary-container transition-colors" data-name="YEEZY BOOST" data-price="₹19,500">
+<span class="material-symbols-outlined" data-weight="fill">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Live Customizer Section -->
+<section class="py-section-gap max-w-[1440px] mx-auto px-8" id="customizer-root">
+    <!-- Injected by features.js -->
+</section>
+
+<!-- Technical Specs / Visualizer -->
+<section class="py-section-gap max-w-[1440px] mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+<div class="order-2 md:order-1">
+<div class="glass-card p-10 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-[120px]">architecture</span>
+</div>
+<h2 class="font-h2 text-black mb-8">PRECISION ENGINEERING</h2>
+<div class="space-y-8">
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-zinc-600">ENERGY RETURN</span>
+<span class="font-label-caps text-primary-container">98%</span>
+</div>
+<div class="h-1 bg-black/10 w-full">
+<div class="h-full bg-primary-container shadow-[0_0_10px_rgba(46,70,255,0.8)]" style="width: 98%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-zinc-600">IMPACT ABSORPTION</span>
+<span class="font-label-caps text-primary-container">92%</span>
+</div>
+<div class="h-1 bg-black/10 w-full">
+<div class="h-full bg-primary-container shadow-[0_0_10px_rgba(46,70,255,0.8)]" style="width: 92%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-zinc-600">LATERAL STABILITY</span>
+<span class="font-label-caps text-primary-container">95%</span>
+</div>
+<div class="h-1 bg-black/10 w-full">
+<div class="h-full bg-primary-container shadow-[0_0_10px_rgba(46,70,255,0.8)]" style="width: 95%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<span class="font-label-caps text-primary mb-4 block">SOLECRAFT LABS</span>
+<h2 class="font-h1 text-black mb-6">EVERY GRAM <br/>MEASURED.</h2>
+<p class="font-body-lg text-zinc-400 mb-8">Our shoes aren't just built; they are simulated, tested, and refined through thousands of digital miles before they ever touch pavement. We use aerospace-grade composites to ensure your gear never quits.</p>
+<button class="flex items-center gap-4 text-black font-display font-bold group">
+                    EXPLORE THE TECHNOLOGY
+                    <span class="p-2 border border-black/20 group-hover:bg-primary-container group-hover:border-primary-container transition-all">
+<span class="material-symbols-outlined">north_east</span>
+</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white w-full py-12 border-t border-black/5">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 px-8 max-w-7xl mx-auto">
+<div class="text-xl font-black text-black font-display">SOLECRAFT</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-lexend text-xs tracking-widest uppercase text-zinc-500 hover:text-indigo-500 transition-colors opacity-80 hover:opacity-100" href="#">Terms</a>
+<a class="font-lexend text-xs tracking-widest uppercase text-zinc-500 hover:text-indigo-500 transition-colors opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="font-lexend text-xs tracking-widest uppercase text-zinc-500 hover:text-indigo-500 transition-colors opacity-80 hover:opacity-100" href="#">Shipping</a>
+<a class="font-lexend text-xs tracking-widest uppercase text-zinc-500 hover:text-indigo-500 transition-colors opacity-80 hover:opacity-100" href="#">Returns</a>
+<a class="font-lexend text-xs tracking-widest uppercase text-zinc-500 hover:text-indigo-500 transition-colors opacity-80 hover:opacity-100" href="#">Contact</a>
+</div>
+<div class="font-lexend text-xs tracking-widest uppercase text-zinc-500">
+                © 2024 SOLECRAFT. ENGINEERED FOR VELOCITY.
+            </div>
+</div>
+</footer>
+<script src="products.js"></script>
+<script src="main.js"></script>
+<script src="features.js"></script>
+<script src="chatbot.js?v=2"></script>
+</body></html>

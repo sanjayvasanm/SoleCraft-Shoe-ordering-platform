@@ -1,0 +1,680 @@
+:root {
+  --primary: #000000;
+  --secondary: #FFFFFF;
+  --gray-light: #F5F5F5;
+  --gray-medium: #E5E5E5;
+  --gray-dark: #757575;
+  --text-main: #000000;
+  --text-muted: #757575;
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-main);
+  background: var(--secondary);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 4rem;
+  border-bottom: 1px solid var(--gray-medium);
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-logo {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.5rem;
+}
+
+.nav-links a {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: black;
+  letter-spacing: 0.05em;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.nav-icon {
+  cursor: pointer;
+}
+
+/* Landing Page Hero */
+.landing-hero {
+  height: calc(100vh - 70px);
+  background: #1a1a1a;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg-image {
+  position: absolute;
+  top: 50%;
+  left: 55%;
+  transform: translate(-50%, -50%) rotate(-5deg);
+  width: 90%;
+  z-index: 1;
+  filter: drop-shadow(0 0 100px rgba(128, 0, 255, 0.2));
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  color: white;
+  padding: 8rem 4rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.hero-tag {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  max-width: 300px;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 1rem 2.5rem;
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 0.1em;
+  transition: var(--transition);
+}
+
+.btn-white {
+  background: white;
+  color: black;
+}
+
+.btn-outline-white {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+.btn-black {
+  background: black;
+  color: white;
+  width: 100%;
+}
+
+.btn-outline-black {
+  background: transparent;
+  color: black;
+  border: 1px solid black;
+  width: 100%;
+}
+
+/* PDP Layout */
+.pdp-container {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  min-height: 100vh;
+}
+
+.pdp-visuals {
+  padding: 2rem;
+  border-right: 1px solid var(--gray-medium);
+}
+
+.pdp-main-image {
+  background: var(--gray-light);
+  aspect-ratio: 4/5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.pdp-main-image img {
+  width: 80%;
+}
+
+.pdp-thumbs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.pdp-thumb {
+  background: var(--gray-light);
+  aspect-ratio: 1/1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pdp-thumb img {
+  width: 70%;
+}
+
+.pdp-details {
+  padding: 4rem;
+}
+
+.pdp-tag {
+  font-size: 0.75rem;
+  color: var(--gray-dark);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.pdp-title {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.pdp-price {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.pdp-description {
+  font-size: 0.9rem;
+  color: var(--gray-dark);
+  margin-bottom: 3rem;
+  max-width: 400px;
+}
+
+/* Size Selection */
+.size-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.size-box {
+  border: 1px solid var(--gray-medium);
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.size-box.active {
+  background: black;
+  color: white;
+  border-color: black;
+}
+
+/* Catalog */
+.catalog-container {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  padding: 4rem;
+  gap: 4rem;
+}
+
+.sidebar h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.sidebar p {
+  font-size: 0.85rem;
+  color: var(--gray-dark);
+  margin-bottom: 2rem;
+}
+
+.filter-section {
+  margin-bottom: 2rem;
+}
+
+.filter-title {
+  font-weight: 800;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.catalog-card {
+  cursor: pointer;
+}
+
+.card-image {
+  background: var(--gray-light);
+  aspect-ratio: 1/1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.card-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: black;
+  color: white;
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 0.4rem 0.8rem;
+  text-transform: uppercase;
+}
+
+.card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.card-title {
+  font-weight: 800;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+}
+
+.card-sub {
+  font-size: 0.7rem;
+  color: var(--gray-dark);
+  margin-top: 0.2rem;
+}
+
+.card-price {
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+/* Shipping / Checkout */
+.checkout-container {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  padding: 4rem;
+  gap: 6rem;
+}
+
+.checkout-section {
+  margin-bottom: 4rem;
+}
+
+.section-number {
+  background: black;
+  color: white;
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 800;
+  margin-right: 1rem;
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--gray-medium);
+  font-family: var(--font-body);
+}
+
+.order-summary {
+  background: white;
+  border: 1px solid var(--gray-medium);
+  padding: 2rem;
+}
+
+/* Cart Page */
+.cart-container {
+  padding: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cart-header {
+  border-bottom: 1px solid var(--gray-medium);
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+.cart-grid {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 4rem;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 150px 1fr auto;
+  gap: 2rem;
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--gray-light);
+}
+
+.cart-item-img {
+  background: var(--gray-light);
+  aspect-ratio: 1/1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-item-details h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.cart-item-details p {
+  font-size: 0.8rem;
+  color: var(--gray-dark);
+}
+
+/* Technical Precision Section on PDP */
+.tech-section {
+  padding: 4rem;
+  background: var(--gray-light);
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.tech-box {
+  background: white;
+  padding: 2rem;
+}
+
+.tech-title {
+  font-weight: 800;
+  font-size: 0.85rem;
+  margin: 1rem 0;
+  text-transform: uppercase;
+}
+
+.tech-text {
+  font-size: 0.8rem;
+  color: var(--gray-dark);
+  line-height: 1.6;
+}
+
+/* Footer */
+.footer {
+  background: black;
+  color: white;
+  padding: 4rem;
+  text-align: center;
+}
+
+/* Utils */
+/* Dark Mode Support - Comprehensive Sync */
+html.dark body {
+  background-color: #121317;
+  color: #FFFFFF;
+}
+
+html.dark header, 
+html.dark nav,
+html.dark footer,
+html.dark .bg-white,
+html.dark .bg-background,
+html.dark .bg-surface,
+html.dark .bg-surface-bright,
+html.dark .bg-surface-container-lowest {
+  background-color: #121317 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+html.dark .bg-surface-container,
+html.dark .bg-surface-container-low,
+html.dark .bg-surface-container-high,
+html.dark .bg-surface-container-highest,
+html.dark .bg-surface-variant,
+html.dark .bg-surface-dim,
+html.dark .bg-zinc-50,
+html.dark .bg-zinc-100,
+html.dark [class*="bg-primary/10"],
+html.dark [class*="bg-primary/5"] {
+  background-color: #1c1d22 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Ensure white text on dark backgrounds */
+html.dark .text-black,
+html.dark .text-zinc-900,
+html.dark .text-on-background,
+html.dark .text-on-surface {
+  color: #FFFFFF !important;
+}
+
+html.dark .text-zinc-500,
+html.dark .text-zinc-400,
+html.dark .text-on-surface-variant,
+html.dark .text-on-secondary-container,
+html.dark .text-outline {
+  color: #ADB5BD !important;
+}
+
+/* Fix for buttons and inputs that might stay white */
+html.dark button:not(.bg-primary-container):not(.bg-black),
+html.dark input,
+html.dark select {
+  background-color: #1c1d22 !important;
+  color: #FFFFFF !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+html.dark .border-black\/5,
+html.dark .border-black\/10,
+html.dark .border-zinc-100,
+html.dark .border-zinc-200,
+html.dark .border-outline-variant {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+html.dark .glass-card {
+  background: rgba(28, 29, 34, 0.8);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+html.dark .indigo-glow {
+  box-shadow: 0 10px 40px rgba(46, 70, 255, 0.2);
+}
+
+/* Specific component fixes */
+html.dark #dna-content,
+html.dark #quick-view-modal > div,
+html.dark #cart-preview {
+  background-color: #121317 !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.animate-in {
+  animation-fill-mode: both;
+}
+
+.fade-in { animation-name: fadeIn; }
+.slide-in-from-bottom-4 { animation-name: slideInUp; }
+.zoom-in-95 { animation-name: zoomIn; }
+
+/* Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(46, 70, 255, 0.2);
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #2e46ff;
+}
+
+/* Microinteractions */
+.btn, button, .cursor-pointer {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn:active, button:active {
+  transform: scale(0.95);
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 20px rgba(46, 70, 255, 0.4);
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-bounce {
+  animation: bounce 0.5s ease;
+}
+
+/* 3D Depth Utilities */
+.product-card, .catalog-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Floating UI Vertical Stacking & Collision Prevention */
+#chatbot-container { z-index: 100; }
+#dna-trigger { z-index: 110; }
+#floating-cart { z-index: 120; }
+
+/* Fixed overlapping logic: dna is at right, cart is at right, chatbot is at left */
+#chat-trigger { left: 32px; bottom: 32px; z-index: 200; }
+#dna-trigger { right: 32px; bottom: 180px; z-index: 190; } /* Moved significantly up to clear cart */
+#floating-cart { right: 32px; bottom: 32px; z-index: 180; }
+#cart-bubble { cursor: pointer; }
+
+/* Customizer UI Polish */
+#customizer-root button {
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+}
+
+#customizer-root .p-4.border.text-left {
+    background-color: #f8f9fa;
+    border-color: #e9ecef;
+}
+
+#customizer-root .bg-black.text-white {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}

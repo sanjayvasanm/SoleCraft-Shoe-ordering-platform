@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SOLECRAFT | Shoe Care</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#F1F3F5",
+                        "surface-container-highest": "#E9ECEF",
+                        "primary-container": "#2e46ff",
+                        "surface-container-high": "#F1F3F5",
+                        "on-primary-fixed-variant": "#0023da",
+                        "secondary-container": "#E9ECEF",
+                        "on-surface-variant": "#495057",
+                        "surface-container-low": "#FFFFFF",
+                        "surface-container-lowest": "#FFFFFF",
+                        "on-tertiary": "#495057",
+                        "on-secondary-fixed-variant": "#495057",
+                        "on-surface": "#121317",
+                        "on-tertiary-fixed-variant": "#495057",
+                        "secondary-fixed": "#F8F9FA",
+                        "surface-bright": "#FFFFFF",
+                        "inverse-primary": "#2941fb",
+                        "primary": "#2e46ff",
+                        "surface-tint": "#2e46ff",
+                        "on-primary": "#FFFFFF",
+                        "surface-container": "#F8F9FA",
+                        "on-secondary-fixed": "#121317",
+                        "on-background": "#121317",
+                        "tertiary-fixed": "#F8F9FA",
+                        "outline": "#ADB5BD",
+                        "inverse-surface": "#121317",
+                        "tertiary-container": "#F1F3F5",
+                        "secondary-fixed-dim": "#DEE2E6",
+                        "error": "#BA1A1A",
+                        "surface": "#FFFFFF",
+                        "on-primary-fixed": "#000a63",
+                        "inverse-on-surface": "#FFFFFF",
+                        "on-error": "#FFFFFF",
+                        "tertiary-fixed-dim": "#DEE2E6",
+                        "on-error-container": "#410002",
+                        "on-primary-container": "#FFFFFF",
+                        "error-container": "#FFDAD6",
+                        "on-secondary": "#FFFFFF",
+                        "outline-variant": "#DEE2E6",
+                        "on-tertiary-container": "#121317",
+                        "secondary": "#495057",
+                        "surface-dim": "#F8F9FA",
+                        "on-tertiary-fixed": "#121317",
+                        "on-secondary-container": "#121317",
+                        "primary-fixed": "#dfe0ff",
+                        "background": "#FFFFFF",
+                        "tertiary": "#495057",
+                        "primary-fixed-dim": "#2e46ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "display": ["Lexend"],
+                        "h1": ["Lexend"],
+                        "h3": ["Lexend"],
+                        "label-caps": ["Space Grotesk"],
+                        "h2": ["Lexend"],
+                        "body-md": ["Lexend"],
+                        "body-lg": ["Lexend"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #FFFFFF;
+            color: #121317;
+        }
+    </style>
+</head>
+<body class="font-body-md bg-white text-on-background">
+<!-- TopNavBar -->
+<header class="bg-white/90 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-black/5">
+<div class="flex justify-between items-center h-20 px-8 max-w-[1440px] mx-auto">
+<a href="index.html" class="text-2xl font-black tracking-tighter text-black italic font-display">SOLECRAFT</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-lexend text-sm tracking-wide uppercase text-zinc-500 hover:text-black transition-all duration-300 active:scale-95 transition-transform" href="catalog.html">Shoes</a>
+<a class="font-lexend text-sm tracking-wide uppercase text-zinc-500 hover:text-black transition-all duration-300 active:scale-95 transition-transform" href="accessories.html">Accessories</a>
+<a class="font-lexend text-sm tracking-wide uppercase text-black border-b-2 border-primary-container pb-1 transition-all duration-300" href="care.html">Care</a>
+</nav>
+<div class="flex items-center gap-6">
+<a href="cart.html" class="text-zinc-500 hover:text-black active:scale-95 transition-transform relative">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="cart-count hidden absolute -top-2 -right-2 bg-primary-container text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+</a>
+<a href="checkout.html" class="text-zinc-500 hover:text-black active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</a>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-24 px-8 max-w-[1440px] mx-auto">
+<div class="mb-16">
+<span class="font-label-caps text-primary uppercase tracking-widest">Maintenance Series</span>
+<h1 class="font-h1 text-h1 text-black mt-4">SHOE CARE</h1>
+<p id="care-count" class="text-xs font-label-caps text-zinc-400 mt-2">Showing 0 items</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12" id="care-grid">
+    <!-- Dynamic Content -->
+</div>
+</main>
+<footer class="bg-white border-t border-black/5 w-full py-12">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 px-8 max-w-1440px mx-auto">
+<a href="index.html" class="text-xl font-black text-black italic">SOLECRAFT</a>
+<p class="font-lexend text-xs tracking-widest uppercase text-zinc-500">© 2024 SOLECRAFT. ENGINEERED FOR VELOCITY.</p>
+</div>
+</footer>
+<script src="products.js"></script>
+<script src="main.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const grid = document.getElementById('care-grid');
+        const count = document.getElementById('care-count');
+        const items = PRODUCTS.filter(p => p.category === 'care');
+        
+        count.textContent = `Showing ${items.length} items`;
+        grid.innerHTML = items.map(p => `
+            <div class="group flex flex-col cursor-pointer bg-white border border-black/5 p-8" onclick="location.href='pdp.html?id=${p.id}'">
+                <div class="relative aspect-square mb-8 overflow-hidden bg-zinc-50">
+                    <img src="${p.image}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                </div>
+                <h3 class="font-h3 text-black uppercase mb-2">${p.name}</h3>
+                <p class="text-zinc-500 text-sm mb-6">${p.tech}</p>
+                <button class="add-to-cart-btn w-full py-4 bg-black text-white font-label-caps uppercase font-bold hover:bg-primary transition-colors"
+                    onclick="event.stopPropagation(); window.Cart.add({name: '${p.name}', price: '₹${p.price.toLocaleString()}', image: '${p.image}'})">
+                    Add to Cart - ₹${p.price.toLocaleString()}
+                </button>
+            </div>
+        `).join('');
+    });
+</script>
+</body></html>
